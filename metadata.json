@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Study Planner",
+  "description": "An AI study planning assistant agent that organizes subjects, generates exam schedules, tracks focus sessions, and exports standalone HTML and ZIP packages for GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

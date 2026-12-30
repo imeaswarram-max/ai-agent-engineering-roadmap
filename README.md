@@ -1,20 +1,20 @@
-# ai-agent-engineering-roadmap
-# AI Agent Engineering Roadmap
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-My structured learning journey to becoming an industry-ready **AI Agent Engineer** — tracking study plans, Python practice, Generative AI, LLMs, LangChain, LangGraph, RAG systems, multi-agent architectures, hands-on projects, notes, and interview preparation.
+# Run and deploy your AI Studio app
 
-- **Focus Area:** Electronics and Communication
-- **Target Date:** 2027-06-30
-- **Daily Target:** 120 min/day
+This contains everything you need to run your app locally.
 
-## Projects & Tools
-- **Cadence Study Planner 
-- **Active Study Plan:** See [`STUDY_PLAN.md`](./STUDY_PLAN.md)
+View your app in AI Studio: https://ai.studio/apps/beda8ccf-5c70-4232-828c-7ed86c250616
 
-## Goal
-Become an industry-ready AI Agent Engineer by mastering Python, LLMs, Generative AI, and Agentic AI architectures. Develop expertise in building autonomous AI agents using LangChain, LangGraph, RAG (Retrieval-Augmented Generation), vector databases, tool calling, and multi-agent systems. Strengthen backend development skills using FastAPI, REST APIs, databases, and cloud deployment. Build production-ready AI applications with memory, planning, reasoning, error handling, and secure API integration.
+## Run Locally
 
-## Progress Summary
-- **Completed Tasks:** 0 / 0
-- **Active Study Plans:** 0
-- **Total Focus Logged:** 0.0 hrs (0 min)
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
