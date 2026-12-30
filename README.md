@@ -8,7 +8,7 @@ My structured learning journey to becoming an industry-ready **AI Agent Engineer
 - **Daily Target:** 120 min/day
 
 ## Projects & Tools
-- **Cadence Study Planner (Study Plan AI Agent)** — Built with Google AI Studio. [Open live app](https://ai.studio/apps/6531681f-ef3f-4ff5-8ae9-a8c05cef18be)
+- **Cadence Study Planner 
 - **Active Study Plan:** See [`STUDY_PLAN.md`](./STUDY_PLAN.md)
 
 ## Goal
